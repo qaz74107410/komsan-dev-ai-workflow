@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "@komsan-supabase-url",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "@komsan-supabase-anon-key",
+    "SUPABASE_SERVICE_ROLE_KEY": "@komsan-supabase-service-key",
+    "N8N_WEBHOOK_BASE_URL": "@komsan-n8n-webhook-url"
+  }
+}
